@@ -11,7 +11,7 @@ A web application that connects to your Steam account, analyzes your game librar
 ## Tech Stack
 - Frontend: Streamlit
 - Backend: Python (pandas, scikit-learn)
-- External APIs: Steam Web API, optional SteamSpy/static metadata
+- External APIs: Steam Web API
 
 ## Setup
 1. Clone the repository
